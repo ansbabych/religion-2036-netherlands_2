@@ -1,0 +1,10 @@
+dimension,scenario,estimate,low90,high90,actual_2017,naive_2008,error,naive_error,actual_inside_90
+believing,slow,4.594,4.472,4.711,4.165,5.023,0.429,0.858,False
+believing,base,4.669,4.52,4.814,4.165,5.023,0.504,0.858,False
+believing,fast,4.745,4.565,4.909,4.165,5.023,0.58,0.858,False
+belonging,slow,0.44,0.421,0.462,0.392,0.526,0.048,0.134,False
+belonging,base,0.437,0.416,0.466,0.392,0.526,0.045,0.134,False
+belonging,fast,0.435,0.41,0.468,0.392,0.526,0.042,0.134,False
+practice,slow,0.211,0.198,0.228,0.172,0.264,0.039,0.092,False
+practice,base,0.203,0.188,0.222,0.172,0.264,0.03,0.092,False
+practice,fast,0.194,0.177,0.216,0.172,0.264,0.022,0.092,False
